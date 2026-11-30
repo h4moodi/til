@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-11-30 · [Stopping /tmp File Squatting with `fs.protected_regular` and `fs.protected_fifos`](2026/11/30-fs-protected-regular-fifos.md) · Linux internals & hardening
 - 2026-11-29 · [Pinning AWS OIDC Trust to GitHub's Immutable Subject Claims](2026/11/29-github-oidc-immutable-subject-claims.md) · Cloud & infrastructure-as-code
 - 2026-11-28 · [JWT Algorithm Confusion: Pin the Algorithm to the Key](2026/11/28-jwt-algorithm-confusion.md) · Cryptography, authentication & identity
 - 2026-11-27 · [Blocking `hostPath` Volumes with a ValidatingAdmissionPolicy](2026/11/27-validating-admission-policy-block-hostpath.md) · Containers & Kubernetes security
