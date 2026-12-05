@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-05 · [Tuning Argon2id and Rehashing on Login](2026/12/05-argon2id-parameters-and-rehash.md) · Cryptography, authentication & identity
 - 2026-12-04 · [The RBAC Verbs That Bypass RBAC: `escalate`, `bind` and `impersonate`](2026/12/04-rbac-escalate-bind-impersonate.md) · Containers & Kubernetes security
 - 2026-12-03 · [Authenticating NTP with Network Time Security (NTS) in chrony](2026/12/03-nts-authenticated-ntp-chrony.md) · Networking & protocols
 - 2026-12-02 · [GitHub Actions Expression Injection: Move `${{ }}` Out of `run:`](2026/12/02-github-actions-expression-injection.md) · CI/CD & software supply-chain security
