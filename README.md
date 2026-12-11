@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-11 · [`nodes/proxy` GET Is Not Read-Only: Swap It for Fine-Grained Kubelet Permissions](2026/12/11-nodes-proxy-get-is-not-read-only.md) · Containers & Kubernetes security
 - 2026-12-10 · [Per-Source Rate and Connection Limits with nftables Dynamic Sets](2026/12/10-nftables-dynamic-sets-per-ip-limits.md) · Networking & protocols
 - 2026-12-09 · [Verifying Build Provenance with `gh attestation verify --signer-workflow`](2026/12/09-gh-attestation-verify-signer-workflow.md) · CI/CD & software supply-chain security
 - 2026-12-08 · [Limit-Overrun Race Conditions with the HTTP/2 Single-Packet Attack](2026/12/08-single-packet-attack-limit-overrun.md) · Web application vulnerabilities & exploitation
