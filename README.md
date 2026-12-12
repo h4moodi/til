@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-12 · [Stopping OAuth Mix-Up Attacks with the `iss` Response Parameter (RFC 9207)](2026/12/12-oauth-iss-response-parameter-mix-up.md) · Cryptography, authentication & identity
 - 2026-12-11 · [`nodes/proxy` GET Is Not Read-Only: Swap It for Fine-Grained Kubelet Permissions](2026/12/11-nodes-proxy-get-is-not-read-only.md) · Containers & Kubernetes security
 - 2026-12-10 · [Per-Source Rate and Connection Limits with nftables Dynamic Sets](2026/12/10-nftables-dynamic-sets-per-ip-limits.md) · Networking & protocols
 - 2026-12-09 · [Verifying Build Provenance with `gh attestation verify --signer-workflow`](2026/12/09-gh-attestation-verify-signer-workflow.md) · CI/CD & software supply-chain security
