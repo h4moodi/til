@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-15 · [ORM Leaks: When Users Control Django `filter()` Keys](2026/12/15-django-orm-leak-filter-kwargs.md) · Web application vulnerabilities & exploitation
 - 2026-12-14 · [Gating Unprivileged User Namespaces with AppArmor on Ubuntu](2026/12/14-apparmor-restrict-unprivileged-userns.md) · Linux internals & hardening
 - 2026-12-13 · [Org-Wide Identity Perimeter with Resource Control Policies (RCPs)](2026/12/13-rcp-enforce-org-identities.md) · Cloud & infrastructure-as-code
 - 2026-12-12 · [Stopping OAuth Mix-Up Attacks with the `iss` Response Parameter (RFC 9207)](2026/12/12-oauth-iss-response-parameter-mix-up.md) · Cryptography, authentication & identity
