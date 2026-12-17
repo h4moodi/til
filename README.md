@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-17 · [TunnelVision: DHCP Option 121 Routes That Bypass Your VPN](2026/12/17-tunnelvision-dhcp-option-121-vpn-leak.md) · Networking & protocols
 - 2026-12-16 · [Keeping Poisoned Caches Out of Release Jobs with `cache-mode`](2026/12/16-github-actions-cache-mode.md) · CI/CD & software supply-chain security
 - 2026-12-15 · [ORM Leaks: When Users Control Django `filter()` Keys](2026/12/15-django-orm-leak-filter-kwargs.md) · Web application vulnerabilities & exploitation
 - 2026-12-14 · [Gating Unprivileged User Namespaces with AppArmor on Ubuntu](2026/12/14-apparmor-restrict-unprivileged-userns.md) · Linux internals & hardening
