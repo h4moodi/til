@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-20 · [`terraform plan` Runs PR Code: Lock Providers to a Mirror](2026/12/20-terraform-plan-code-execution.md) · Cloud & infrastructure-as-code
 - 2026-12-19 · [Finding SSH Servers Still Negotiating Non-Post-Quantum Key Exchange](2026/12/19-openssh-post-quantum-kex-audit.md) · Cryptography, authentication & identity
 - 2026-12-18 · [Cached Private Images Are Not Free-for-All: Kubelet Pull Credential Verification](2026/12/18-kubelet-image-pull-credential-verification.md) · Containers & Kubernetes security
 - 2026-12-17 · [TunnelVision: DHCP Option 121 Routes That Bypass Your VPN](2026/12/17-tunnelvision-dhcp-option-121-vpn-leak.md) · Networking & protocols
