@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-21 · [Gating Service Sandboxing in CI with `systemd-analyze security --threshold`](2026/12/21-systemd-analyze-security-threshold.md) · Linux internals & hardening
 - 2026-12-20 · [`terraform plan` Runs PR Code: Lock Providers to a Mirror](2026/12/20-terraform-plan-code-execution.md) · Cloud & infrastructure-as-code
 - 2026-12-19 · [Finding SSH Servers Still Negotiating Non-Post-Quantum Key Exchange](2026/12/19-openssh-post-quantum-kex-audit.md) · Cryptography, authentication & identity
 - 2026-12-18 · [Cached Private Images Are Not Free-for-All: Kubelet Pull Credential Verification](2026/12/18-kubelet-image-pull-credential-verification.md) · Containers & Kubernetes security
