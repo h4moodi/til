@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-23 · [ArtiPACKED: Tokens Leaking Through Artifacts via `persist-credentials`](2026/12/23-artipacked-checkout-persist-credentials.md) · CI/CD & software supply-chain security
 - 2026-12-22 · [Broken `postMessage` Origin Checks: Compare `event.origin` Exactly](2026/12/22-postmessage-origin-check-bypasses.md) · Web application vulnerabilities & exploitation
 - 2026-12-21 · [Gating Service Sandboxing in CI with `systemd-analyze security --threshold`](2026/12/21-systemd-analyze-security-threshold.md) · Linux internals & hardening
 - 2026-12-20 · [`terraform plan` Runs PR Code: Lock Providers to a Mirror](2026/12/20-terraform-plan-code-execution.md) · Cloud & infrastructure-as-code
