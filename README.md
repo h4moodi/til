@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-26 · [Passkeys: Enforce the UV Flag on the Server](2026/12/26-webauthn-enforce-uv-flag-server-side.md) · Cryptography, authentication & identity
 - 2026-12-25 · [Closing the `Unconfined` Gap with Kubelet `seccompDefault`](2026/12/25-kubelet-seccomp-default.md) · Containers & Kubernetes security
 - 2026-12-24 · [Anti-Spoofing with nftables `fib` Reverse-Path Filtering](2026/12/24-nftables-fib-reverse-path-filtering.md) · Networking & protocols
 - 2026-12-23 · [ArtiPACKED: Tokens Leaking Through Artifacts via `persist-credentials`](2026/12/23-artipacked-checkout-persist-credentials.md) · CI/CD & software supply-chain security
