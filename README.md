@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2026-12-27 · [Cross-Service Confused Deputy: Pin Service Principals with `aws:SourceArn`](2026/12/27-aws-cross-service-confused-deputy-source-arn.md) · Cloud & infrastructure-as-code
 - 2026-12-26 · [Passkeys: Enforce the UV Flag on the Server](2026/12/26-webauthn-enforce-uv-flag-server-side.md) · Cryptography, authentication & identity
 - 2026-12-25 · [Closing the `Unconfined` Gap with Kubelet `seccompDefault`](2026/12/25-kubelet-seccomp-default.md) · Containers & Kubernetes security
 - 2026-12-24 · [Anti-Spoofing with nftables `fib` Reverse-Path Filtering](2026/12/24-nftables-fib-reverse-path-filtering.md) · Networking & protocols
