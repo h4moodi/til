@@ -8,6 +8,7 @@ Each entry covers what the thing is, a minimal working example, when you'd reach
 
 <!-- entries are added below, newest first -->
 
+- 2027-01-02 · [SAML Signature Wrapping: Only Read the Node the Signature Covered](2027/01/02-saml-signature-wrapping-read-signed-node.md) · Cryptography, authentication & identity
 - 2027-01-01 · [Limiting Anonymous API Server Access to Health Endpoints](2027/01/01-anonymous-auth-configurable-endpoints.md) · Containers & Kubernetes security
 - 2026-12-31 · [DNS Cookies: Cheap Anti-Spoofing for UDP DNS](2026/12/31-dns-cookies-anti-spoofing.md) · Networking & protocols
 - 2026-12-30 · [Allowlisting Dependency Install Scripts with pnpm `allowBuilds`](2026/12/30-pnpm-allowbuilds-dependency-scripts.md) · CI/CD & software supply-chain security
